@@ -60,3 +60,46 @@ with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
     f.write(english_text)
 
 print("✅ Translation completed (with retries).")
+
+#! simple logic of ocr for single img
+# from PIL import Image, ImageEnhance, ImageFilter
+# import pytesseract
+# import os
+
+# # Tesseract paths
+# pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+# os.environ["TESSDATA_PREFIX"] = r"C:\Program Files\Tesseract-OCR\tessdata"
+
+# # Load image
+# img = Image.open("images/gm.jpg")
+
+# # Convert to grayscale
+# img = img.convert("L")
+
+# # Increase contrast
+# enhancer = ImageEnhance.Contrast(img)
+# img = enhancer.enhance(2.5)
+
+# # Optional: sharpen
+# img = img.filter(ImageFilter.SHARPEN)
+
+# # Optional: resize to double size
+# img = img.resize((img.width*2, img.height*2), Image.LANCZOS)
+
+# # Run OCR
+# text = pytesseract.image_to_string(img, lang="eng")
+# print("OCR output:")
+# print(text)
+
+
+# import re
+# text_clean = re.sub(r"[^\w\s]", "", text)  # removes punctuation like (, )
+# text_clean = text_clean.replace("\n", " ")     # replace newlines with space
+# text_clean = text_clean.strip()   
+
+# print("Cleaned OCR text:", text_clean)
+
+# now for larger
+
+
+# translater func
